@@ -3,30 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>SCP / MTF / SITE Terminal</title>
 
   <!-- Styles & JS -->
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 
-  <!-- PyScript Core CSS & JS -->
+  <!-- PyScript Core CSS & JS (Note: full release path is required) -->
   <link rel="stylesheet" href="https://pyscript.net">
   <script type="module" src="https://pyscript.net"></script>
 </head>
 <body>
   <header>
-    <h1>Welcome</h1>
+    <h1>Site Terminal</h1>
   </header>
 
   <main>
-    <p>Start building your page here.</p>
+    <p>Check the browser console (F12) for interpreter output.</p>
+    <!-- Optional container if you want to display logs on the page -->
+    <pre id="terminal-output"></pre>
   </main>
 
   <footer>
     <p>&copy; 2026</p>
   </footer>
 
-  <!-- Run your Python interpreter script -->
+  <!-- Load your custom script files into PyScript's virtual filesystem -->
+  <py-config>
+    [[fetch]]
+    files = ["173.scp"]
+  </py-config>
+
+  <!-- Run your Python interpreter -->
   <script type="py" src="./SCPMTFSITE_interpurter.py"></script>
 </body>
 </html>
