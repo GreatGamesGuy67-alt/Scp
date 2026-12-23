@@ -1,1 +1,13 @@
+# SCP-173 Variables & Abilities
+ability ObjectClass = "Euclid";
+ability Nickname = 'The Sculpture';
+ability MoveSpeed = 100;
+ability BlinkInterval = 3;
+ability Weakness = `Direct Eye Contact`;
+ability AttackType = 'Neck Snap';
 
+# Outputting abilities and voicelines
+voiceline("SCP-173 initialized.");
+voiceline(Nickname);
+voiceline(Weakness);
+voiceline(MoveSpeed);
