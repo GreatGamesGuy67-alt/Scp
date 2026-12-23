@@ -1,2 +1,8 @@
 *.mtf linguist-detectable=true
 *.mtf linguist-language=Text
+
+*.scp linguist-detectable=true
+*.scp linguist-language=Text
+
+*.site linguist-detectable=true
+*.site linguist-language=Text
