@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 
-  <!-- PyScript Core CSS & JS (Note: full release path is required) -->
+  <!-- PyScript Core CSS & JS (2026.7.3) -->
   <link rel="stylesheet" href="https://pyscript.net">
   <script type="module" src="https://pyscript.net"></script>
 </head>
@@ -19,8 +19,7 @@
   </header>
 
   <main>
-    <p>Check the browser console (F12) for interpreter output.</p>
-    <!-- Optional container if you want to display logs on the page -->
+    <p>Interpreter Output:</p>
     <pre id="terminal-output"></pre>
   </main>
 
@@ -28,13 +27,7 @@
     <p>&copy; 2026</p>
   </footer>
 
-  <!-- Load your custom script files into PyScript's virtual filesystem -->
-  <py-config>
-    [[fetch]]
-    files = ["173.scp"]
-  </py-config>
-
-  <!-- Run your Python interpreter -->
-  <script type="py" src="./SCPMTFSITE_interpurter.py"></script>
+  <!-- Load 173.scp (and any .mtf / .site files) into PyScript's virtual filesystem -->
+  <script type="py" src="./SCPMTFSITE_interpurter.py" config='{"files": {"./173.scp": "./173.scp"}}'></script>
 </body>
 </html>
